@@ -13,6 +13,11 @@ I practise Python daily alongside SQL as part of my preparation for Data Analyst
 | 3 | Detect Floating Point Number | Regex and Parsing | Easy | [Python](regex-and-parsing/detect-floating-point-number.py) |
 | 4 | Re.split() | Regex and Parsing | Easy | [Python](regex-and-parsing/re-split.py) |
 | 5 | Group(), Groups() & Groupdict() | Regex and Parsing | Easy | [Python](regex-and-parsing/group-groups-groupdict.py) |
+| 6 | List Comprehensions | Basic Data Types | Easy | [Python](basic-data-types/list-comprehensions.py) |
+| 7 | Find the Runner-Up Score! | Basic Data Types | Easy | [Python](basic-data-types/find-the-runner-up-score.py) |
+| 8 | Nested Lists | Basic Data Types | Easy | [Python](basic-data-types/nested-lists.py) |
+| 9 | Finding the percentage | Basic Data Types | Easy | [Python](basic-data-types/finding-the-percentage.py) |
+| 10 | Word Order | Collections | Medium | [Python](collections/word-order.py) |
 
 ## Structure
 
@@ -23,6 +28,7 @@ introduction/
 basic-data-types/
 strings/
 regex-and-parsing/
+collections/
 ```
 
 ## Connect
