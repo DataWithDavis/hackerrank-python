@@ -18,6 +18,11 @@ I practise Python daily alongside SQL as part of my preparation for Data Analyst
 | 8 | Nested Lists | Basic Data Types | Easy | [Python](basic-data-types/nested-lists.py) |
 | 9 | Finding the percentage | Basic Data Types | Easy | [Python](basic-data-types/finding-the-percentage.py) |
 | 10 | Word Order | Collections | Medium | [Python](collections/word-order.py) |
+| 11 | sWAP cASE | Strings | Easy | [Python](strings/swap-case.py) |
+| 12 | String Split and Join | Strings | Easy | [Python](strings/string-split-and-join.py) |
+| 13 | What's Your Name? | Strings | Easy | [Python](strings/whats-your-name.py) |
+| 14 | Mutations | Strings | Easy | [Python](strings/mutations.py) |
+| 15 | Find a string | Strings | Easy | [Python](strings/find-a-string.py) |
 
 ## Structure
 
