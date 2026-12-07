@@ -23,6 +23,11 @@ I practise Python daily alongside SQL as part of my preparation for Data Analyst
 | 13 | What's Your Name? | Strings | Easy | [Python](strings/whats-your-name.py) |
 | 14 | Mutations | Strings | Easy | [Python](strings/mutations.py) |
 | 15 | Find a string | Strings | Easy | [Python](strings/find-a-string.py) |
+| 16 | String Validators | Strings | Easy | [Python](strings/string-validators.py) |
+| 17 | Text Alignment | Strings | Easy | [Python](strings/text-alignment.py) |
+| 18 | Text Wrap | Strings | Easy | [Python](strings/text-wrap.py) |
+| 19 | Designer Door Mat | Strings | Easy | [Python](strings/designer-door-mat.py) |
+| 20 | String Formatting | Strings | Easy | [Python](strings/string-formatting.py) |
 
 ## Structure
 
