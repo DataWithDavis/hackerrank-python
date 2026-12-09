@@ -28,6 +28,9 @@ I practise Python daily alongside SQL as part of my preparation for Data Analyst
 | 18 | Text Wrap | Strings | Easy | [Python](strings/text-wrap.py) |
 | 19 | Designer Door Mat | Strings | Easy | [Python](strings/designer-door-mat.py) |
 | 20 | String Formatting | Strings | Easy | [Python](strings/string-formatting.py) |
+| 21 | Alphabet Rangoli | Strings | Easy | [Python](strings/alphabet-rangoli.py) |
+| 22 | Capitalize! | Strings | Easy | [Python](strings/capitalize.py) |
+| 23 | The Minion Game | Strings | Medium | [Python](strings/the-minion-game.py) |
 
 ## Structure
 
