@@ -31,6 +31,9 @@ I practise Python daily alongside SQL as part of my preparation for Data Analyst
 | 21 | Alphabet Rangoli | Strings | Easy | [Python](strings/alphabet-rangoli.py) |
 | 22 | Capitalize! | Strings | Easy | [Python](strings/capitalize.py) |
 | 23 | The Minion Game | Strings | Medium | [Python](strings/the-minion-game.py) |
+| 24 | Merge the Tools! | Strings | Medium | [Python](strings/merge-the-tools.py) |
+| 25 | Python Evaluation | Built-ins | Easy | [Python](built-ins/python-evaluation.py) |
+| 26 | Athlete Sort | Built-ins | Medium | [Python](built-ins/athlete-sort.py) |
 
 ## Structure
 
@@ -42,6 +45,7 @@ basic-data-types/
 strings/
 regex-and-parsing/
 collections/
+built-ins/
 ```
 
 ## Connect
