@@ -34,6 +34,9 @@ I practise Python daily alongside SQL as part of my preparation for Data Analyst
 | 24 | Merge the Tools! | Strings | Medium | [Python](strings/merge-the-tools.py) |
 | 25 | Python Evaluation | Built-ins | Easy | [Python](built-ins/python-evaluation.py) |
 | 26 | Athlete Sort | Built-ins | Medium | [Python](built-ins/athlete-sort.py) |
+| 27 | Zipped! | Built-ins | Easy | [Python](built-ins/zipped.py) |
+| 28 | Input() | Built-ins | Easy | [Python](built-ins/input.py) |
+| 29 | Any or All | Built-ins | Easy | [Python](built-ins/any-or-all.py) |
 
 ## Structure
 
